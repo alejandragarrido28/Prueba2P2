@@ -1,0 +1,3 @@
+[✓] Hacer la prueba
+[X] Hacer ejercicio[ ] Prueba2[ ] Hacer Proyecto
+[✓] hacer tareas[ ] Prueba de Error
